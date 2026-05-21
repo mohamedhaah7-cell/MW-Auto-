@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تعلم محركات وكهرباء السيارات</title>
+  <style>
+    body {
+      font-family: Arial;
+      direction: rtl;
+      background: #f5f5f5;
+      text-align: center;
+    }
+    header {
+      background: #222;
+      color: white;
+      padding: 20px;
+    }
+    section {
+      margin: 20px;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+    }
+    img {
+      width: 300px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🚗 تعلم محركات وكهرباء السيارات</h1>
+</header>
+
+<section>
+  <h2>محرك السيارة</h2>
+  <p>تعرف على أجزاء المحرك وطريقة عمله.</p>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Car_engine.jpg">
+</section>
+
+<section>
+  <h2>كهرباء السيارة</h2>
+  <p>تعلم البطارية والأسلاك والحساسات.</p>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Car_wiring.jpg">
+</section>
+
+</body>
+</html>
